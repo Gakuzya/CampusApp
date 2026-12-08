@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --kazatu-green: #0f4c3a;
+  --kazatu-navy: #0f2d52;
+}
+
+body {
+  background-color: #eef2f6;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Чистая печать PDF-справки с QR-кодом (скрывает оболочку и телефонную рамку) */
+@media print {
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-certificate-only {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
