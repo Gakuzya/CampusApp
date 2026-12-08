@@ -11,16 +11,16 @@ import {
 export const DEMO_STUDENT: StudentProfile = {
   id: "STU-2023-05714",
   iin: "050814551234",
-  fullNameRu: "Сериков Айдар Маратович",
-  fullNameKz: "Серіков Айдар Маратұлы",
+  fullNameRu: "Кузембаев Данияр Русланович",
+  fullNameKz: "Күзембаев Данияр Русланұлы",
   group: "05-057-23-14",
   facultyRu: "Факультет компьютерных систем и профессионального образования (КСиПО)",
   facultyKz: "Компьютерлік жүйелер және кәсіптік білім беру факультеті (КЖжКББ)",
-  programRu: "6B06102 — Информационные системы",
-  programKz: "6B06102 — Ақпараттық жүйелер",
+  programRu: "6B06103 — Бизнес-информатика",
+  programKz: "6B06103 — Бизнес-информатика",
   course: 3,
   gpa: 3.74,
-  advisor: "к.т.н., асс. проф. Ахметова Г.К.",
+  advisor: "ст. преподаватель Шынтемір И.Б.",
 };
 
 export const DEMO_OPERATOR = {
@@ -405,7 +405,7 @@ export const SEED_STATE: PersistedState = {
     {
       id: "REQ-2026-0142",
       docNumber: "№ 05-14/2026-0842",
-      studentName: "Сериков Айдар Маратович",
+      studentName: "Кузембаев Данияр Русланович",
       studentIin: "050814551234",
       studentGroup: "05-057-23-14",
       type: "study_cert",
@@ -418,7 +418,7 @@ export const SEED_STATE: PersistedState = {
     {
       id: "REQ-2026-0158",
       docNumber: "№ 05-14/2026-0858",
-      studentName: "Сериков Айдар Маратович",
+      studentName: "Кузембаев Данияр Русланович",
       studentIin: "050814551234",
       studentGroup: "05-057-23-14",
       type: "transcript",

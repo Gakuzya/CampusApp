@@ -103,6 +103,21 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       if (savedRole === "student" || savedRole === "operator") setRoleState(savedRole);
       const cached = localStorage.getItem(OFFLINE_CACHE_KEY);
       if (cached) setState(JSON.parse(cached) as PersistedState);
+
+      const params = new URLSearchParams(window.location.search);
+      const demoParam = params.get("demo");
+      const tabParam = params.get("tab") as MobileTab | null;
+      if (demoParam === "student" || demoParam === "operator") {
+        setRoleState(demoParam);
+      }
+      if (
+        tabParam === "schedule" ||
+        tabParam === "notifications" ||
+        tabParam === "map" ||
+        tabParam === "cos"
+      ) {
+        setActiveTab(tabParam);
+      }
     } catch {
       // ignore
     }

@@ -21,10 +21,18 @@ seifullin-campus/
 │       └── KPI_Metrics.csv
 ├── diagrams/                                # ЧАСТЬ 3. Автоматическая генерация схем (300 DPI PNG)
 │   ├── generate_diagrams.py                 # Скрипт построения диаграмм из /analytics/csv/
+│   ├── generate_dashboard_fig.py            # Визуализация дашборда Power BI
+│   ├── compose_app_figures.py               # Компоновка скриншотов PWA и /admin
 │   └── output/
 │       ├── fig1_wbs_tree.png                # Иерархическая структура работ (5 фаз, 15 пакетов)
 │       ├── fig2_gantt_roadmap.png           # Диаграмма Ганта на 24 недели с вехами M1–M6
-│       └── fig3_risk_matrix.png             # Тепловая матрица рисков 5×5 (R-01..R-08)
+│       ├── fig3_risk_matrix.png             # Тепловая матрица рисков 5×5 (R-01..R-08)
+│       ├── fig4_powerbi_dashboard.png       # Аналитический дашборд мониторинга в Power BI
+│       ├── fig5_app_screens.png             # Экранные формы мобильного PWA (390×844)
+│       └── fig6_admin_panel.png             # Веб-кабинет оператора ЦОС (/admin)
+├── report/                                  # Итоговый отчёт по проектному экзамену (ГОСТ 7.32)
+│   ├── generate_report_docx.py              # Генератор документа Word с таблицами и рисунками
+│   └── Проектный_экзамен_Seifullin_Campus_2026.docx
 └── app/                                     # ЧАСТЬ 1. Рабочий прототип Next.js PWA + Веб-кабинет ЦОС
     ├── public/manifest.json                 # Манифест PWA
     └── src/

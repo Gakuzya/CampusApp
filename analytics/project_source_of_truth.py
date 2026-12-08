@@ -774,10 +774,10 @@ KPI_METRICS = [
         "Metric_Name": "Стабильность приложения (Crash-Free Sessions)",
         "Category": "Качество ПО",
         "Baseline_Before": 0.0,
-        "Target_Value": 99.0,
+        "Target_Value": 99.5,
         "Actual_Value": 99.6,
         "Unit": "%",
-        "Achievement_Pct": 100.6,
+        "Achievement_Pct": 100.1,
         "Comment": "Мониторинг Firebase Crashlytics по итогам пилота",
     },
     {
